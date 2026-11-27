@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.control.lock
+*.tmp
+.env
+.env.*
+!.env.example
+node_modules/
+.claude/settings.local.json
+.mcp.json
+.playwright-mcp/
+.harness/spec.md
+.harness/integration_research.json
+.harness/sprints/*
+!.harness/sprints/.gitkeep
+.harness/evidence/*
+!.harness/evidence/.gitkeep

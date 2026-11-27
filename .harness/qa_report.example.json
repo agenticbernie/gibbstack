@@ -1,0 +1,40 @@
+{
+  "_example_only": "Mẫu schema, KHÔNG phải kết quả nghiệm thu. Thay toàn bộ nội dung bằng bằng chứng thật; một entry cho MỖI AC trong hợp đồng.",
+  "sprint_id": "01",
+  "attempt": 1,
+  "contract_sha256": "REPLACE_WITH_SEALED_CONTRACT_SHA256",
+  "status": "FAILED",
+  "scores": {
+    "completeness": 0,
+    "functionality": 0,
+    "ui_design": 0,
+    "code_quality": 0
+  },
+  "score_reasons": {
+    "completeness": "Chưa được kiểm thử; đây chỉ là mẫu.",
+    "functionality": "Chưa được kiểm thử; đây chỉ là mẫu.",
+    "ui_design": "Chưa được kiểm thử; đây chỉ là mẫu.",
+    "code_quality": "Chưa review source; đây chỉ là mẫu."
+  },
+  "criteria": [
+    {
+      "id": "AC-01",
+      "status": "BLOCKED",
+      "steps": ["Thay bằng các bước thực sự đã thao tác hoặc nguyên nhân chưa thể thao tác."],
+      "expected": "Thay bằng kết quả trong hợp đồng.",
+      "actual": "Chưa kiểm thử — đây chỉ là mẫu.",
+      "evidence": []
+    }
+  ],
+  "failure_reasons": [
+    {
+      "criterion_id": "SYSTEM",
+      "reason": "Chưa có kết quả nghiệm thu thực tế; file này chỉ mô tả schema.",
+      "reproduction_steps": ["Chạy ứng dụng thật và kiểm thử bằng Playwright trước khi ghi qa_report.json."]
+    }
+  ],
+  "browser_used": false,
+  "server_stopped": true,
+  "console_errors": [],
+  "network_errors": []
+}
